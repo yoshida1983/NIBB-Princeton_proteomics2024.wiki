@@ -90,5 +90,74 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
     <td>R. 113 (GF)</td>
   </tr>
 
+<table>
 
-</table>
+### Thursday, May 16, 2024
+<table>
+  <tr>
+    <td>When</td>
+    <td>What</td>
+    <td>Who</td>
+    <td>Where</td>
+  </tr>
+  <tr>
+    <td>9:00 - 10:30</td>
+    <td>Lab Hands-on part 3</td>
+    <td>Lecturers</td>
+    <td>R. B07(BF)</td>
+  </tr>
+  <tr>
+    <td>(Coffee break)</td>
+    <td></td>
+    <td></td>
+    <td>R. 113 (GF)</td>
+  </tr>
+  <tr>
+    <td>10:50 - 12:30</td>
+    <td>Course Lecture 2: (Title)</td>
+    <td>Prof. Ileana Cristea</td>
+    <td>R. 111 (GF)</td>
+  </tr>
+  <tr>
+    <td>(Lunch break)</td>
+    <td></td>
+    <td></td>
+    <td>R. B05 (BF)</td>
+  </tr>
+  <tr>
+    <td>13:30 - 14:30</td>
+    <td>Tutorial 2: (Title)</td>
+    <td>Dr. Todd Greco</td>
+    <td>R. 111 (GF)</td>
+  </tr>
+  <tr>
+    <td>14:30 - 14:45</td>
+    <td>Group Photo</td>
+    <td>ALL participants</td>
+    <td>Entrance</td>
+  <tr>
+    <td>(Coffee break)</td>
+    <td></td>
+    <td></td>
+    <td>R. 113 (GF)</td>
+  </tr>
+  <tr>
+    <td>15:00 - 16:00</td>
+    <td>Scientific Lecture 2: (Title)</td>
+    <td>Prof. Hidetaka Kosako</td>
+    <td>R. 111 (GF)</td>
+  </tr>
+  <tr>
+    <td>16:10 - 17:10</td>
+    <td>Tutorial 3: (Title)</td>
+    <td>Dr. Todd Greco</td>
+    <td>R. 111 (GF)</td>
+  </tr>
+  <tr>
+    <td>17:20 - 18:00</td>
+    <td>Lan Hands-on part 4</td>
+    <td>Lecturers</td>
+    <td>R. B07 (BF), Common Facilities I</td>
+  </tr>
+
+<table>
