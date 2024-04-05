@@ -1,12 +1,74 @@
 # Overview
 This is a 3-day practical course combining hands-on training and lectures. Students will learn essential skills in proteomic sample preparation, LC-MS/MS instrument method development, quantitative proteomics analysis, and data interpretation. In the hands-on training, students will focus on sample preparation for whole proteome and proximity labeling quantitative mass spectrometry analysis. The students will take these datasets through guided, hands-on bioinformatics tutorials utilizing open-source software platforms to perform quantitative and functional analysis. Course lectures will cover a range of topics, from the basics of LC-MS/MS instrumentation to emerging proteomics technologies, including protein complex analysis, spatially restricted proteomes, near single cell samples, and bioinformatic strategies for data analysis and biological interpretation. We are pleased to have Prof. Ileana Cristea and Dr. Todd Greco from Princeton University, and Prof. Hidetaka Kosako from Tokushima University who are world-leading scientists in this field, to give intensive lectures and experimental instruction on mass-spectrometry and bioinformatics, and proximity labeling analyses.
 # Organizers, Lecturers and Instructors
-<u>Prof. Ileana Cristea</u> (Princeton Univ.) and Dr. Todd Greco (Princeton Univ.);
-
-<u>Prof. Naoto Ueno</u> (NINS/NIBB);
-
-<u>Prof. Shuji Sigenobu</u> (NIBB), Dr. Takuya Yoshida (NIBB), Ms. Tomoko Mori (NIBB) and Ms. Yumiko Makino (NIBB);
-
-<u>Prof. Hidetaka Kosako</u> (Tokushima Univ.) and Dr. Kohei Nishino (Tokushima Univ.)
-
+<u>Prof. Ileana Cristea</u> (Princeton Univ.) and Dr. Todd Greco (Princeton Univ.);<br />
+<u>Prof. Naoto Ueno</u> (NINS/NIBB);<br />
+<u>Prof. Shuji Sigenobu</u> (NIBB), Dr. Takuya Yoshida (NIBB), Ms. Tomoko Mori (NIBB) and Ms. Yumiko Makino (NIBB);<br />
+<u>Prof. Hidetaka Kosako</u> (Tokushima Univ.) and Dr. Kohei Nishino (Tokushima Univ.)<br />
 [underlined: organizers]
+# Participants
+# Schedule
+## Wednesday, May 15, 2024
+<table>
+  <tr>
+    <td>Time</td>
+    <td>What</td>
+    <td>Who</td>
+    <td>Where</td>
+  </tr>
+  <tr>
+    <td>8:30 - 9:00</td>
+    <td>Registration</td>
+    <td>ALL participants</td>
+    <td>Entrance</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:05 - 10:45</td>
+    <td>Course Lecture 1: (Title)</td>
+    <td>Prof. Ileana Cristea</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+  <tr>
+    <td>9:00 - 9:05</td>
+    <td>Opening Remarks</td>
+    <td>TBA</td>
+    <td>R. 111 (Ground Floor)</td>
+  </tr>
+
+</table>
