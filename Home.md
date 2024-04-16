@@ -16,3 +16,20 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 ## Schedule
 <p>
   <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Schedule">Schedule</a>
+</p>
+
+## Course Materials
+### Lectures [by Prof. Cristea]
+  <li>Course Lecture 1
+  <li>Course Lecture 2
+  <li>Course Lecture 3
+
+### Tutorials [by Dr. Greco]
+  <li>Tutorial 1
+  <li>Tutorial 2
+  <li>Tutorial 3
+
+### Hands-on in lab
+  <li>Protocol for the course [optimized by Prof. Kosako and Dr. Nishino]
+
+### Hands-on bioinformatics [by Dr. Greco]
