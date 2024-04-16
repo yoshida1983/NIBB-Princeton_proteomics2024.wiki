@@ -15,4 +15,4 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 ## Participants
 ## Schedule
 <p>
-  <li>Schedule
+  <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Schedule">Schedule</a>
