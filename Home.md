@@ -30,7 +30,7 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <li>Tutorial 3
 
 ### Hands-on in lab
-  <li><a href="https://www.nibb.ac.jp/proteomics_course_2024/NIBB-Princeton_joint_protepmics_TC2024_poster.pdf">Hands-on in lab Schedule</a><br><br>
+  <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Hands%E2%80%90on-in-lab-Schedule">Hands-on in lab Schedule</a><br><br>
   <li>Protocol for the course [optimized by Prof. Kosako and Dr. Nishino]
   <li>Original protocol
   <li>Useful protocols
