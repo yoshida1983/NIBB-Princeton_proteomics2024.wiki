@@ -30,6 +30,9 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <li>Tutorial 3
 
 ### Hands-on in lab
+  <li>Procedures<br><br>
   <li>Protocol for the course [optimized by Prof. Kosako and Dr. Nishino]
+  <li>Original protocol
+  <li>Useful protocols
 
 ### Hands-on bioinformatics [by Dr. Greco]
