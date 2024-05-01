@@ -67,12 +67,6 @@
     <td>R. B07 (BF)</td>
   </tr>
   <tr>
-    <td>17:30 - 18:00</td>
-    <td>Panel Discussion</td>
-    <td>Lecturers</td>
-    <td>R. 111 (GF)</td>
-  </tr>
-  <tr>
     <td>18:00 -</td>
     <td>Reception Dinner</td>
     <td>ALL participants</td>
