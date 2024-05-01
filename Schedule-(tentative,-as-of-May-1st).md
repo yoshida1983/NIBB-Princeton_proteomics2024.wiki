@@ -70,7 +70,7 @@
     <td>18:00 -</td>
     <td>Reception Dinner</td>
     <td>ALL participants</td>
-    <td>R. 113 (GF)</td>
+    <td>Staff hall</td>
   </tr>
 
 <table>
