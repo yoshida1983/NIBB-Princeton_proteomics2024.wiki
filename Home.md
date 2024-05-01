@@ -12,7 +12,6 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 <u>Prof. Shuji Sigenobu</u> (NIBB), Dr. Takuya Yoshida (NIBB), Ms. Tomoko Mori (NIBB) and Ms. Yumiko Makino (NIBB);<br />
 <u>Prof. Hidetaka Kosako</u> (Tokushima Univ.) and Dr. Kohei Nishino (Tokushima Univ.)<br />
 [underlined: organizers]
-## Participants
 ## Schedule
 <p>
   <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Schedule">Schedule</a>
