@@ -211,7 +211,7 @@
   <tr>
     <td>17:15 - 17:30</td>
     <td>Concluding Remarks</td>
-    <td>TBA</td>
+    <td>Prof. Naoto Ueno</td>
     <td>R. 111 (GF)</td>
   </tr>
 
