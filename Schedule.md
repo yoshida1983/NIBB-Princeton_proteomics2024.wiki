@@ -1,4 +1,4 @@
-## Please be aware that the schedule provided below is subject to change and is accurate as of May 1st.
+## Please be aware that the schedule provided below is subject to change and is accurate as of May 9th.
 
 ### Wednesday, May 15, 2024
 <table>
@@ -17,12 +17,12 @@
   <tr>
     <td>9:00 - 9:05</td>
     <td>Opening Remarks</td>
-    <td>TBA</td>
+    <td>Prof. Kiyokazu Agata (Director General, NIBB)</td>
     <td>R. 111 (Ground Floor)</td>
   </tr>
   <tr>
     <td>9:05 - 10:45</td>
-    <td>Course Lecture 1: (Title)</td>
+    <td>Course Lecture 1: MS-based proteomics & protein quantification</td>
     <td>Prof. Ileana Cristea</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td>11:00 - 12:00</td>
-    <td>Tutorial 1: (Title)</td>
+    <td>Tutorial 1: MS principles and instrumentation</td>
     <td>Dr. Todd Greco</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -58,7 +58,7 @@
   </tr>
   <tr>
     <td>15:00 - 16:00</td>
-    <td>Scientific Lecture 1: (Title)</td>
+    <td>Scientific Lecture 1: Organelle remodeling and cellular communication within a viral microenvironment</td>
     <td>Prof. Ileana Cristea</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -99,7 +99,7 @@
   </tr>
   <tr>
     <td>10:50 - 12:30</td>
-    <td>Course Lecture 2: (Title)</td>
+    <td>Course Lecture 2: Protein complexes and interaction networks</td>
     <td>Prof. Ileana Cristea</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -111,7 +111,7 @@
   </tr>
   <tr>
     <td>13:30 - 14:30</td>
-    <td>Tutorial 2: (Title)</td>
+    <td>Tutorial 2: Data analysis: workflows and software selection</td>
     <td>Dr. Todd Greco</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -128,13 +128,13 @@
   </tr>
   <tr>
     <td>15:00 - 16:00</td>
-    <td>Scientific Lecture 2: (Title)</td>
+    <td>Scientific Lecture 2: Analysis of intracellular and extracellular protein-protein interactions using advanced proteomic technologies</td>
     <td>Prof. Hidetaka Kosako</td>
     <td>R. 111 (GF)</td>
   </tr>
   <tr>
     <td>16:10 - 17:10</td>
-    <td>Tutorial 3: (Title)</td>
+    <td>Tutorial 3: Data interpretation: protein and pathway network analysis</td>
     <td>Dr. Todd Greco</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -157,7 +157,7 @@
   </tr>
   <tr>
     <td>9:00 - 10:40</td>
-    <td>Course Lecture 3: (Title)</td>
+    <td>Course Lecture 3: Post-translational modifications: diversity and dynamics</td>
     <td>Prof. Ileana Cristea</td>
     <td>R. 111 (GF)</td>
   </tr>
@@ -192,7 +192,7 @@
   </tr>
   <tr>
     <td>15:00 - 16:00</td>
-    <td>Scientific Lecture 3: (Title)</td>
+    <td>Scientific Lecture 3: Functional proteomics captures a link between Huntington's disease pathobiology and protein interaction dynamics</td>
     <td>Dr. Todd Greco</td>
     <td>R. 111 (GF)</td>
   </tr>
