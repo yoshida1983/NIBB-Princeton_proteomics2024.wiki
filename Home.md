@@ -34,7 +34,10 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <li>Original protocol
   <li>Useful references<br>
   <a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01764-8">Motani et al., Cell Rep. 2022 Dec 20;41(12):111868.</a><br>
-  <a href="https://pubs.acs.org/doi/10.1021/acs.jproteome.2c00130">Nishino et al., J Proteome Res. 2022 Sep 2;21(9):2094-2103.</a>
+  <a href="https://pubs.acs.org/doi/10.1021/acs.jproteome.2c00130">Nishino et al., J Proteome Res. 2022 Sep 2;21(9):2094-2103.</a><br>
+  <a href="https://www.jstage.jst.go.jp/article/jpros/7/1/7_9/_article/-char/ja/">西野 耕平, 小迫 英尊. 日本プロテオーム学会誌, 2022, 7 巻, 1 号, p. 9-14.<br><br>
+  <a href="https://www.yodosha.co.jp/jikkenigaku/book/9784758125697/index.html">近接依存性標識法が拓く相互作用解析の新時代</a>  (実験医学 2023年7月号 Vol.41 No.11)
+
  
 
 ### Hands-on bioinformatics [by Dr. Greco]
