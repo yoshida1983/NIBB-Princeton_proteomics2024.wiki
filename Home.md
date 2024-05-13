@@ -38,6 +38,16 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <a href="https://www.jstage.jst.go.jp/article/jpros/7/1/7_9/_article/-char/ja/">西野 耕平, 小迫 英尊. 日本プロテオーム学会誌, 2022, 7 巻, 1 号, p. 9-14.<br><br>
   <a href="https://www.yodosha.co.jp/jikkenigaku/book/9784758125697/index.html">近接依存性標識法が拓く相互作用解析の新時代</a>  (実験医学 2023年7月号 Vol.41 No.11)
 
- 
-
 ### Hands-on bioinformatics [by Dr. Greco]
+  <li>Open Source Software
+  <li>Optional Useful tools
+
+### Data download
+  <li>Data obtained in the course
+  <li>Demo data
+
+### Further reading
+## Questionnaire
+## Photo gallery
+
+<small>&copy; 2024 Trans-Omics Facility, NIBB, NINS All Rights Reserved.</small>
