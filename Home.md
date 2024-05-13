@@ -30,7 +30,7 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 
 ### Hands-on in lab
   <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Hands%E2%80%90on-in-lab-Schedule">Hands-on in lab Schedule</a><br><br>
-  <li>Protocol for the course [optimized by Prof. Kosako and Dr. Nishino]
+  <li><a href="https://docs.google.com/document/d/1kgJrhGlWE9AQxWKaj-MTTLkrEncUeBfv/edit?usp=sharing&ouid=103764082179146062462&rtpof=true&sd=true">Protocol for the course</a> [optimized by Prof. Kosako and Dr. Nishino]
   <li><a href="https://docs.google.com/document/d/12hF_4Gfo0dFlD16PX7ERhgZTg3QDayb0/edit?usp=sharing&ouid=103764082179146062462&rtpof=true&sd=true">Original protocol</a>
   <li>Useful references<br>
   <a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01764-8">Motani et al., Cell Rep. 2022 Dec 20;41(12):111868.</a><br>
