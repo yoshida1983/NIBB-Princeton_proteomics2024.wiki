@@ -1,5 +1,3 @@
-## Please be aware that the schedule provided below is subject to change and is accurate as of May 1st.
-
 ### Wednesday, May 15, 2024
 <table>
   <tr>
@@ -17,7 +15,7 @@
   <tr>
     <td>13:00 - 13:05</td>
     <td>General precautions</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>R. B07 (Basement Floor)</td>
   </tr>
   <tr>
@@ -29,13 +27,13 @@
   <tr>
     <td>13:20 - 14:00</td>
     <td>Methanol/Chloroform Precipitation</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>R. B07</td>
   </tr>
   <tr>
     <td>14:00 - 14:40</td>
     <td>Immobilization (applying proteins to beads)</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>R. B07</td>
   </tr>
   <tr>
@@ -53,13 +51,13 @@
   <tr>
     <td>16:00 - 16:40</td>
     <td>Immobilization (wash)</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>R. B07</td>
   </tr>
   <tr>
     <td>16:40 - 17:00</td>
     <td>Digestion</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>R. B07</td>
   </tr>
   <tr>
@@ -88,13 +86,13 @@
   <tr>
     <td>9:00 - 10:30</td>
     <td>Desalting</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>R. B07</td>
   </tr>
   <tr>
     <td>10:30 - </td>
     <td>Concentration using SpeedVac</td>
-    <td>TBA</td>
+    <td>Lecturers</td>
     <td>Common Facilities I</td>
   </tr>
   <tr>
