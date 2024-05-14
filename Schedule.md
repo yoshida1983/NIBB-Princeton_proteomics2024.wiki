@@ -154,9 +154,9 @@
     <td>Where</td>
   </tr>
   <tr>
-    <td>9:00 - 10:40</td>
-    <td>Course Lecture 3: Post-translational modifications: diversity and dynamics</td>
-    <td>Prof. Ileana Cristea</td>
+    <td>9:00 - 10:00</td>
+    <td>Bioinformatics Hands-on part 1</td>
+    <td>Dr. Todd Greco</td>
     <td>R. 111 (GF)</td>
   </tr>
   <tr>
@@ -166,9 +166,9 @@
     <td>R. 113 (GF)</td>
   </tr>
   <tr>
-    <td>11:00 - 12:00</td>
-    <td>Bioinformatics Hands-on part 1</td>
-    <td>Dr. Todd Greco</td>
+    <td>10:20 - 12:00</td>
+    <td>Course Lecture 3: Post-translational modifications: diversity and dynamics</td>
+    <td>Prof. Ileana Cristea</td>
     <td>R. 111 (GF)</td>
   </tr>
   <tr>
