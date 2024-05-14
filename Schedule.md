@@ -1,5 +1,3 @@
-## Please be aware that the schedule provided below is subject to change and is accurate as of May 9th.
-
 ### Wednesday, May 15, 2024
 <table>
   <tr>
