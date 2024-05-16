@@ -44,7 +44,11 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   FragPipe (<a href="https://github.com/Nesvilab/FragPipe">link</a>)<br>
   DIA-NN (<a href="https://github.com/vdemichev/DiaNN">link</a>)<br>
   Cytoscape (<a href="https://cytoscape.org/">link</a>)<br>
-  <li>Optional Useful tools
+  <li>Optional Useful tools<br>
+  Analyst Suites (<a href="https://analyst-suites.org/">link</a>)<br>
+  STRING (<a href="https://string-db.org/">link</a>)<br>
+  ShinyGO (<a href="http://bioinformatics.sdstate.edu/go/">link</a>)<br>
+  Enrichr (<a href="https://maayanlab.cloud/Enrichr/">link</a>)<br>  
 
 ### Data download
   <li>Data obtained in the course
