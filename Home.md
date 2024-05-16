@@ -40,7 +40,10 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 
 ### Hands-on bioinformatics [by Dr. Greco]
   <li>Handout (<a href="https://drive.google.com/file/d/1CvOO4U2odKr-yr2waU9KQFwDjwBWw-xi/view?usp=sharing">PDF</a>)
-  <li>Open Source Software
+  <li>Open Source Software<br>
+  FragPipe (<a href="https://github.com/Nesvilab/FragPipe">link</a>)<br>
+  DIA-NN (<a href="https://github.com/vdemichev/DiaNN">link</a>)<br>
+  Cytoscape (<a href="https://cytoscape.org/">link</a>)<br>
   <li>Optional Useful tools
 
 ### Data download
