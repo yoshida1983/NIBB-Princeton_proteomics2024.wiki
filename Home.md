@@ -24,8 +24,8 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <li>Course Lecture 3: Post-translational modifications: diversity and dynamics
 
 ### Tutorials [by Dr. Greco]
-  <li>Tutorial 1: MS principles and instrumentation
-  <li>Tutorial 2: Data analysis: workflows and software selection
+  <li>Tutorial 1: MS principles and instrumentation (<a href="https://drive.google.com/file/d/1eohEsGH2w9qphEoyY0QEnjTbTMt_IQdH/view?usp=sharing">PDF</a>)
+  <li>Tutorial 2: Data analysis: workflows and software selection (<a href="https://drive.google.com/file/d/1WxJG-S3HX5DQ7Yrn_0WiT1RoAENZnJJi/view?usp=sharing">PDF</a>)
   <li>Tutorial 3: Data interpretation: protein and pathway network analysis
 
 ### Hands-on in lab
