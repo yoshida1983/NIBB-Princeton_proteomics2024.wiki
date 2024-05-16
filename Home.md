@@ -24,9 +24,9 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <li>Course Lecture 3: Post-translational modifications: diversity and dynamics
 
 ### Tutorials [by Dr. Greco]
-  <li>Tutorial 1
-  <li>Tutorial 2
-  <li>Tutorial 3
+  <li>Tutorial 1: MS principles and instrumentation
+  <li>Tutorial 2: Data analysis: workflows and software selection
+  <li>Tutorial 3: Data interpretation: protein and pathway network analysis
 
 ### Hands-on in lab
   <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Hands%E2%80%90on-in-lab-Schedule">Hands-on in lab Schedule</a><br><br>
