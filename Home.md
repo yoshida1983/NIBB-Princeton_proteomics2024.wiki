@@ -39,6 +39,7 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   <a href="https://www.yodosha.co.jp/jikkenigaku/book/9784758125697/index.html">近接依存性標識法が拓く相互作用解析の新時代</a>  (実験医学 2023年7月号 Vol.41 No.11)
 
 ### Hands-on bioinformatics [by Dr. Greco]
+  <li>Handout (<a href="https://drive.google.com/file/d/1CvOO4U2odKr-yr2waU9KQFwDjwBWw-xi/view?usp=sharing">PDF</a>)
   <li>Open Source Software
   <li>Optional Useful tools
 
