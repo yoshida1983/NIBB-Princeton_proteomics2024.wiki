@@ -59,5 +59,6 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 To students of the course:
 We would appreciate your feedback! (<a href="https://forms.gle/k4zVQLqYaHuyWfcB6">Questionnaire</a>)
 ## Photo gallery
+  <li>Group Photo (Thursday, May 16, 2024) (<a href="https://drive.google.com/file/d/15GMBTHoxlsh8TvoNSVp1GMnUVcgEtaC9/view?usp=sharing">1</a>, <a href="https://drive.google.com/file/d/16bRJdnw8LD1BDAPVSdNmlBsTCDychA6h/view?usp=sharing">2</a>, <a href="https://drive.google.com/file/d/1xEmKusSzlj0QlXYA56PMx4s7tWOpkjWs/view?usp=sharing">3</a>)
 
 <small>&copy; 2024 Trans-Omics Facility, NIBB, NINS All Rights Reserved.</small>
