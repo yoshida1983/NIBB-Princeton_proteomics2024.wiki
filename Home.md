@@ -21,7 +21,7 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 ### Lectures [by Prof. Cristea]
   <li>Course Lecture 1: MS-based proteomics & protein quantification (<a href="https://drive.google.com/file/d/11WKylLxx-dyryyJbjiYk6nKM2pMYL4ni/view?usp=sharing">PDF</a>)
   <li>Course Lecture 2: Protein complexes and interaction networks (<a href="https://drive.google.com/file/d/1KUV7Dz6QIuwnzsLqnYnNBS7sM98j6tlU/view?usp=sharing">PDF</a>)
-  <li>Course Lecture 3: Post-translational modifications: diversity and dynamics
+  <li>Course Lecture 3: Post-translational modifications: diversity and dynamics (<a href="https://drive.google.com/file/d/1sWKQqFVwzoXeAtgjrXEgW9w6JuKSF_w2/view?usp=sharing">PDF</a>)
 
 ### Tutorials [by Dr. Greco]
   <li>Tutorial 1: MS principles and instrumentation (<a href="https://drive.google.com/file/d/1eohEsGH2w9qphEoyY0QEnjTbTMt_IQdH/view?usp=sharing">PDF</a>)
