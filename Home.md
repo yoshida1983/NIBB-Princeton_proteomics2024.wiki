@@ -26,7 +26,7 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 ### Tutorials [by Dr. Greco]
   <li>Tutorial 1: MS principles and instrumentation (<a href="https://drive.google.com/file/d/1eohEsGH2w9qphEoyY0QEnjTbTMt_IQdH/view?usp=sharing">PDF</a>)
   <li>Tutorial 2: Data analysis: workflows and software selection (<a href="https://drive.google.com/file/d/1WxJG-S3HX5DQ7Yrn_0WiT1RoAENZnJJi/view?usp=sharing">PDF</a>)
-  <li>Tutorial 3: Data interpretation: protein and pathway network analysis
+  <li>Tutorial 3: Data interpretation: protein and pathway network analysis (<a href="https://drive.google.com/file/d/1r-MgO34GpzDRkP24vU9ZkchAN4pU0UuC/view?usp=sharing">PDF</a>)
 
 ### Hands-on in lab
   <li><a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Hands%E2%80%90on-in-lab-Schedule">Hands-on in lab Schedule</a><br><br>
