@@ -53,6 +53,11 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
 ### Data download (<a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Data-download">download page</a>)
 
 ### Further reading
+  <li> Aebersold and Mann. Mass-spectrometric exploration of proteome structure and function. Nature. 2016 Sep 15;537(7620):347-55. (<a href="https://www.nature.com/articles/nature19949">link</a>) (<a href="https://drive.google.com/file/d/1HMHlAyDoLl8LQo8___3JsTXbGqBYO1-G/view?usp=sharing">PDF</a>)
+  <li> Christopher et al. Subcellular proteomics. Nat Rev Methods Primers. 2021;1:32. (<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451152/">link</a>) (<a href="https://drive.google.com/file/d/14-FfJUTdbfQooliBHpNZj9JbaFeBVfkj/view?usp=sharing">PDF</a>)
+  <li> Greco, Kennedy, and Cristea. Proteomic Technologies for Deciphering Local and Global Protein Interactions. Trends Biochem Sci. 2020 May;45(5):454-455. (<a href="https://www.sciencedirect.com/science/article/pii/S0968000420300256?via%3Dihub">link</a>) (<a href="https://drive.google.com/file/d/1zvb39wlLe9CdRBfeX9PctDvRv5lOsWrQ/view?usp=sharing">PDF</a>)
+  <li> Reed, Tyl, Tadych, Troyanskaya, and Cristea. Tapioca: a platform for predicting de novo protein-protein interactions in dynamic contexts. Nat Methods. 2024 Mar;21(3):488-500. (<a href="https://www.nature.com/articles/s41592-024-02179-9">link</a>) (<a href="https://drive.google.com/file/d/1I6EKUifgPKY9XhlnHCYgga0Cti5zmzuY/view?usp=sharing">PDF</a>)
+
 ## Questionnaire
 To students of the course:
 We would appreciate your feedback! (<a href="https://forms.gle/k4zVQLqYaHuyWfcB6">Questionnaire</a>)
