@@ -50,9 +50,7 @@ This is a 3-day practical course combining hands-on training and lectures. Stude
   ShinyGO (<a href="http://bioinformatics.sdstate.edu/go/">link</a>) (<a href="https://www.youtube.com/watch?v=HdNOYoTKUJw">YouTube</a>)<br>
   Enrichr (<a href="https://maayanlab.cloud/Enrichr/">link</a>)<br>  
 
-### Data download
-  <li>Data obtained in the course
-  <li>Demo data
+### Data download (<a href="https://github.com/yoshida1983/NIBB-Princeton_proteomics2024/wiki/Data-download">download page</a>)
 
 ### Further reading
 ## Questionnaire
