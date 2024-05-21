@@ -58,5 +58,9 @@ To students of the course:
 We would appreciate your feedback! (<a href="https://forms.gle/k4zVQLqYaHuyWfcB6">Questionnaire</a>)
 ## Photo gallery
   <li>Group Photo (Thursday, May 16, 2024) (<a href="https://drive.google.com/file/d/15GMBTHoxlsh8TvoNSVp1GMnUVcgEtaC9/view?usp=sharing">1</a>, <a href="https://drive.google.com/file/d/16bRJdnw8LD1BDAPVSdNmlBsTCDychA6h/view?usp=sharing">2</a>, <a href="https://drive.google.com/file/d/1xEmKusSzlj0QlXYA56PMx4s7tWOpkjWs/view?usp=sharing">3</a>)
+  <li>Day 1 (Wednesday, May 15, 2024) (<a href="https://drive.google.com/drive/folders/1pj7kW_IeBUk_ip5VixKcyHpihmHsO9Ss?usp=sharing">link</a>)
+  <li>Day 2 (Thursday, May 16, 2024) (<a href="https://drive.google.com/drive/folders/1FK_6YqI9CXns8Hv3zOwmilMztyDQcqzm?usp=sharing">link</a>)
+  <li>Day 3 (Friday, May 17, 2024) (<a href="https://drive.google.com/drive/folders/18jMqFlaQ2LlfZCh038mkb-wzb6Q0ta91?usp=sharing">link</a>)
+  <li>Reception Dinner (Wednesday, May 15, 2024) (<a href="https://drive.google.com/drive/folders/1K5udRFUIjjl2HGGx7wMKtvlHT9RrZTZo?usp=sharing">link</a>)
 
 <small>&copy; 2024 Trans-Omics Facility, NIBB, NINS All Rights Reserved.</small>
