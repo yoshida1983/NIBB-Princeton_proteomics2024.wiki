@@ -67,5 +67,6 @@ We would appreciate your feedback! (<a href="https://forms.gle/k4zVQLqYaHuyWfcB6
   <li>Day 2 (Thursday, May 16, 2024) (<a href="https://drive.google.com/drive/folders/1FK_6YqI9CXns8Hv3zOwmilMztyDQcqzm?usp=sharing">link</a>)
   <li>Day 3 (Friday, May 17, 2024) (<a href="https://drive.google.com/drive/folders/18jMqFlaQ2LlfZCh038mkb-wzb6Q0ta91?usp=sharing">link</a>)
   <li>Reception Dinner (Wednesday, May 15, 2024) (<a href="https://drive.google.com/drive/folders/1K5udRFUIjjl2HGGx7wMKtvlHT9RrZTZo?usp=sharing">link</a>)
+  <li>Addendum (<a href="https://drive.google.com/drive/folders/1GbB67bkL12u6uox9NLc_7_NLb84zOrK1?usp=sharing">link</a>) [added 2024/05/24]
 
 <small>&copy; 2024 Trans-Omics Facility, NIBB, NINS All Rights Reserved.</small>
